@@ -1,19 +1,3 @@
-Claro! Aqui está o código completo e revisado.
-
-As principais alterações que fiz, conforme discutido anteriormente, foram:
-
-1.  **Inteligência na Geração de Conclusões:** Substituí a lógica de "resumo" por uma chamada a um modelo de linguagem (LLM) para interpretar a resposta do agente e gerar uma conclusão real e perspicaz.
-2.  **Robustez:** Adicionei um mecanismo de *fallback*. Se a geração da conclusão inteligente falhar, o sistema volta a usar o método antigo para não interromper a execução.
-3.  **Clareza na Interface:** Melhorei a exibição da memória para destacar a "Conclusão" de forma mais clara.
-4.  **Otimização:** O modelo de linguagem usado para gerar as conclusões é agora armazenado na sessão (`st.session_state`) para ser reutilizado, melhorando a eficiência.
-
-Basta copiar e colar este código completo no seu arquivo Python.
-
----
-
-### Código Completo Revisado
-
-```python
 import streamlit as st
 import pandas as pd
 import os
